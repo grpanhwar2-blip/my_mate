@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1002342819907",
+    "project_id": "my-mate-91519",
+    "storage_bucket": "my-mate-91519.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002342819907:android:79591be04acdc5783fccf6",
+        "android_client_info": {
+          "package_name": "com.example.my_mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbpmuuOcNG88EDbaZMkVzfthBH_5s8XOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
